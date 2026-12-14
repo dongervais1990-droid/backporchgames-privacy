@@ -1,10 +1,11 @@
 # Back Porch Games — Privacy Policy
 
 Public privacy policy page for games published by Back Porch Games
-(Block Brunch: Block Puzzle, Big Dill: Idle Pickle Tycoon, and future titles).
+(Block Brunch: Block Puzzle, Big Dill: Idle Pickle Tycoon, Hive Got This, and future titles).
 
 - **Live page:** https://dongervais1990-droid.github.io/backporchgames-privacy/
   (after GitHub Pages is enabled — see below)
+- **Hive Got This:** https://dongervais1990-droid.github.io/backporchgames-privacy/hive-got-this.html
 - **File:** `index.html` — the full policy. Contact: backporchgamesnc@gmail.com
 
 ## Enabling GitHub Pages (one-time)
